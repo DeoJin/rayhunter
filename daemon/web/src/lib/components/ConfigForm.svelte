@@ -129,7 +129,7 @@
                     >
                         <option value={0}>0 - Disable button control</option>
                         <option value={1}
-                            >1 - Double-tap power button to start/stop recording</option
+                            >1 - Double-tap power button to start new recording</option
                         >
                     </select>
                 </div>
